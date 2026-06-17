@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Copa do Mundo 2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="navbar__logo">
+    <span class="trophy">🏆</span>
+    Copa<span>2026</span>
+  </div>
+  <ul class="navbar__links" id="navLinks">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="index.html#jogos">Jogos</a></li>
+    <li><a href="index.html#categorias">Categorias</a></li>
+    <li><a href="contato.html" class="active">Contato</a></li>
+    <li><a href="ingresso.html" class="navbar__cta">Comprar Ingresso</a></li>
+  </ul>
+  <button class="navbar__toggle" id="navToggle" aria-label="Menu">☰</button>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__badge">💬 Estamos aqui para ajudar</div>
+  <h1 class="section-title">Fale Conosco</h1>
+  <p class="section-desc" style="margin: 0.8rem auto 0; color: rgba(255,255,255,0.65);">
+    Dúvidas, solicitações ou suporte — nossa equipe responde em até 4 horas.
+  </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+  <div class="contact-section__inner">
+
+    <!-- INFO -->
+    <div class="contact-info">
+      <div class="section-label">📍 Informações</div>
+      <h2 class="section-title" style="font-size:1.5rem;">Canais de Atendimento</h2>
+      <p class="section-desc">Escolha o canal mais conveniente. Nossa equipe está disponível para ajudar com compras, cancelamentos e dúvidas gerais.</p>
+
+      <div class="contact-item">
+        <div class="contact-item__icon">📧</div>
+        <div>
+          <div class="contact-item__label">E-mail</div>
+          <div class="contact-item__value">suporte@copa2026ingressos.com</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item__icon">📞</div>
+        <div>
+          <div class="contact-item__label">Telefone</div>
+          <div class="contact-item__value">0800 726 2026</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item__icon">💬</div>
+        <div>
+          <div class="contact-item__label">WhatsApp</div>
+          <div class="contact-item__value">+55 (11) 9 9999-2026</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item__icon">🕐</div>
+        <div>
+          <div class="contact-item__label">Horário de Atendimento</div>
+          <div class="contact-item__value">Seg–Sex: 08h às 22h<br>Sáb–Dom: 10h às 18h</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item__icon">📍</div>
+        <div>
+          <div class="contact-item__label">Endereço</div>
+          <div class="contact-item__value">Av. Paulista, 1000 — São Paulo, SP</div>
+        </div>
+      </div>
+
+      <div class="contact-social">
+        <a href="#" title="Instagram">📷</a>
+        <a href="#" title="Twitter / X">🐦</a>
+        <a href="#" title="Facebook">👍</a>
+        <a href="#" title="YouTube">▶️</a>
+        <a href="#" title="TikTok">🎵</a>
+      </div>
+
+      <!-- FAQ rápido -->
+      <div style="margin-top:2.5rem;">
+        <div class="section-label" style="margin-bottom:1rem;">❓ Perguntas Frequentes</div>
+        <div class="faq-list" id="faqList">
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">Como recebo meu ingresso? <span class="faq-icon">＋</span></div>
+            <div class="faq-answer">Seu ingresso digital é enviado por e-mail em até 24 horas após a confirmação do pagamento.</div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">Posso cancelar ou transferir? <span class="faq-icon">＋</span></div>
+            <div class="faq-answer">Cancelamentos são aceitos até 48h antes do jogo com reembolso integral. Transferências para terceiros não são permitidas.</div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">Quais formas de pagamento são aceitas? <span class="faq-icon">＋</span></div>
+            <div class="faq-answer">Aceitamos cartão de crédito/débito, Pix (5% de desconto) e boleto bancário.</div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">O ingresso é oficial da FIFA? <span class="faq-icon">＋</span></div>
+            <div class="faq-answer">Sim, todos os ingressos são oficiais e têm garantia de autenticidade FIFA com código QR único.</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div>
+      <div class="form-card">
+        <div class="form-card__title">✉️ Enviar Mensagem</div>
+
+        <div id="contactSuccess" class="success-msg">
+          ✅ Mensagem enviada! Responderemos em até 4 horas úteis.
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="c-nome">Nome</label>
+            <input type="text" id="c-nome" name="c-nome" placeholder="Seu nome" />
+          </div>
+          <div class="form-group">
+            <label for="c-sobrenome">Sobrenome</label>
+            <input type="text" id="c-sobrenome" name="c-sobrenome" placeholder="Sobrenome" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="c-email">E-mail</label>
+          <input type="email" id="c-email" name="c-email" placeholder="seu@email.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="c-telefone">Telefone (opcional)</label>
+          <input type="tel" id="c-telefone" name="c-telefone" placeholder="(00) 90000-0000" />
+        </div>
+
+        <div class="form-group">
+          <label for="c-assunto">Assunto</label>
+          <select id="c-assunto" name="c-assunto">
+            <option value="">— Selecione o assunto —</option>
+            <option value="compra">Dúvida sobre compra</option>
+            <option value="cancelamento">Cancelamento / Reembolso</option>
+            <option value="ingresso">Problema com ingresso recebido</option>
+            <option value="pagamento">Problema com pagamento</option>
+            <option value="pacote">Pacotes e Grupos</option>
+            <option value="outro">Outro assunto</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="c-pedido">Número do Pedido (se houver)</label>
+          <input type="text" id="c-pedido" name="c-pedido" placeholder="Ex: PED-2026-00123" />
+        </div>
+
+        <div class="form-group">
+          <label for="c-mensagem">Mensagem</label>
+          <textarea id="c-mensagem" name="c-mensagem" rows="5" placeholder="Descreva sua dúvida ou solicitação com o máximo de detalhes..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="c-origem">Como nos conheceu?</label>
+          <select id="c-origem" name="c-origem">
+            <option value="">— Selecione (opcional) —</option>
+            <option value="google">Google</option>
+            <option value="instagram">Instagram</option>
+            <option value="indicacao">Indicação de amigo</option>
+            <option value="tv">TV / Rádio</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+
+        <div class="form-check">
+          <input type="checkbox" id="c-newsletter" name="c-newsletter" />
+          <label for="c-newsletter">Quero receber novidades e promoções da Copa2026 por e-mail.</label>
+        </div>
+
+        <div class="form-check">
+          <input type="checkbox" id="c-termos" name="c-termos" />
+          <label for="c-termos">Li e aceito a <a href="#">Política de Privacidade</a> e autorizo o uso dos meus dados para resposta à mensagem.</label>
+        </div>
+
+        <button class="btn btn--primary btn--full" type="button" onclick="handleContato()">
+          📩 Enviar Mensagem
+        </button>
+
+        <p style="text-align:center; font-size:0.78rem; color: var(--cinza-texto); margin-top:0.9rem;">
+          ⏱️ Prazo de resposta: até 4 horas em dias úteis
+        </p>
+      </div>
+
+      <!-- MAPA PLACEHOLDER -->
+      <div style="margin-top:1.5rem; background: rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius: var(--radius); padding:2rem; text-align:center;">
+        <div style="font-size:2.5rem; margin-bottom:0.8rem;">🗺️</div>
+        <div style="font-size:0.95rem; font-weight:700; margin-bottom:0.3rem;">Nossa Localização</div>
+        <div style="font-size:0.82rem; color: var(--cinza-texto);">Av. Paulista, 1000 — Bela Vista, São Paulo — SP · CEP 01310-100</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer__logo">🏆 Copa<span>2026</span></div>
+  <div class="footer__links">
+    <a href="index.html">Início</a>
+    <a href="ingresso.html">Ingressos</a>
+    <a href="contato.html">Contato</a>
+    <a href="#">Política de Privacidade</a>
+    <a href="#">Termos de Uso</a>
+  </div>
+  <p class="footer__copy">© 2026 Copa2026 Ingressos. Site não oficial — fins demonstrativos.</p>
+</footer>
+
+<style>
+/* FAQ styles */
+.faq-list { display: flex; flex-direction: column; gap: 0.6rem; }
+.faq-item {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+.faq-item:hover { border-color: rgba(245,197,24,0.3); }
+.faq-item.open  { border-color: var(--amarelo); }
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.faq-icon { font-size: 1.2rem; color: var(--amarelo); transition: transform var(--transition); }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.6;
+  padding: 0 1.1rem;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+.faq-item.open .faq-answer {
+  max-height: 200px;
+  padding: 0 1.1rem 1rem;
+}
+</style>
+
+<script>
+  // Mobile menu
+  const toggle = document.getElementById('navToggle');
+  const links  = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+
+  // FAQ toggle
+  function toggleFaq(el) {
+    const isOpen = el.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) el.classList.add('open');
+  }
+
+  // Contact form
+  function handleContato() {
+    const nome   = document.getElementById('c-nome').value.trim();
+    const email  = document.getElementById('c-email').value.trim();
+    const assunto = document.getElementById('c-assunto').value;
+    const msg    = document.getElementById('c-mensagem').value.trim();
+    const termos = document.getElementById('c-termos').checked;
+
+    if (!nome)    { alert('Por favor, informe seu nome.'); return; }
+    if (!email)   { alert('Por favor, informe seu e-mail.'); return; }
+    if (!assunto) { alert('Por favor, selecione um assunto.'); return; }
+    if (!msg)     { alert('Por favor, escreva sua mensagem.'); return; }
+    if (!termos)  { alert('Você precisa aceitar a Política de Privacidade para enviar a mensagem.'); return; }
+
+    const success = document.getElementById('contactSuccess');
+    success.classList.add('show');
+    success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+    // Reset form
+    ['c-nome','c-sobrenome','c-email','c-telefone','c-pedido','c-mensagem'].forEach(id => {
+      document.getElementById(id).value = '';
+    });
+    ['c-assunto','c-origem'].forEach(id => {
+      document.getElementById(id).selectedIndex = 0;
+    });
+    document.getElementById('c-termos').checked = false;
+    document.getElementById('c-newsletter').checked = false;
+  }
+</script>
+</body>
+</html>
